@@ -32,7 +32,10 @@
 
 # Experience
 > 2019-2024 
-* Working Student in ESE Engineering und Software-Entwicklung GmbH
+* Working Student (Software Developer) in ESE Engineering und Software-Entwicklung GmbH
+* C++ and Python Development
+* Railway Software Testing
+
 > 2015-2018 
 * Java Software Developer / Jordan
 
