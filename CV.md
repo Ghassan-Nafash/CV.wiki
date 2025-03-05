@@ -21,7 +21,7 @@
 * Reinforcement Learning
 * Real-time model-based optimization and model predictive control
 * Model-based controllers
-
+* Whole-Body QP-based Control
 > 2019-2024
 * MSc. Informatik in robotics by TU-Braunschweig - Institute of Robotics and Process Control - IRP
 * Master Thesis: Modelling and QP-Control of a Simulated Large-Scale Mobile Robot Platform
